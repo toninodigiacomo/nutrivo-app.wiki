@@ -15,7 +15,7 @@ Tant qu'aucune clé n'est enregistrée, le bouton d'estimation par photo indique
 2. Choisis de prendre une photo ou d'en choisir une depuis ta galerie.
 3. Attends l'analyse (quelques secondes).
 4. Le formulaire d'enregistrement rapide se pré-remplit avec le nom du plat identifié et son estimation de calories/macros.
-5. **Relis et corrige si besoin avant d'enregistrer** — l'estimation n'est jamais enregistrée automatiquement.
+5. **Relis et corrige si besoin avant d'enregistrer** - l'estimation n'est jamais enregistrée automatiquement.
 
 ## Les limites à connaître
 C'est une estimation par intelligence artificielle à partir de l'apparence du plat, pas une pesée précise.  
