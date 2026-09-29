@@ -1,7 +1,7 @@
 Nutrivo n'est pas distribué sur l'App Store ni sur le Google Play Store, mais s'installe comme une vraie application sur ton téléphone, gratuitement, en quelques secondes - grâce à la technologie PWA (Progressive Web App).
 
 ## Sur iPhone (Safari)
-1. Ouvre [nutrivo.vektoriel.com](https://nutrivo.vektoriel.com) **dans Safari** — l'installation ne fonctionne pas depuis un autre navigateur sur iOS (voir plus bas).
+1. Ouvre [nutrivo.vektoriel.com](https://nutrivo.vektoriel.com) **dans Safari** - l'installation ne fonctionne pas depuis un autre navigateur sur iOS (voir plus bas).
 2. Appuie sur le bouton **Partager** (le carré avec une flèche vers le haut).
 3. Choisis **Sur l'écran d'accueil**.
 4. Valide. L'icône Nutrivo apparaît sur ton écran d'accueil.
