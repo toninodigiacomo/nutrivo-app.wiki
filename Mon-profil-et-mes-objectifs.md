@@ -26,4 +26,4 @@ Chaque fois que tu recalcules tes objectifs, l'ancien calcul reste visible dans 
 Un bouton dédié permet de faire une demande de passage à Premium, à valider par un administrateur. Voir [[Devenir Premium]].
 
 ## Clé API pour l'estimation par photo (Premium)
-Si tu es Premium, une section spécifique de cette page permet d'enregistrer ta propre clé API Gemini — voir [[Estimation des calories par photo]] pour la marche à suivre complète.
+Si tu es Premium, une section spécifique de cette page permet d'enregistrer ta propre clé API Gemini - voir [[Estimation des calories par photo]] pour la marche à suivre complète.
