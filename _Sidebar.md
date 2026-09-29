@@ -20,4 +20,4 @@
 
 **Autres**
 - [[Langues disponibles]]
-- [[Confidentialite et suppression de compte]]
+- [[Confidentialité et suppression de compte]]
