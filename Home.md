@@ -31,7 +31,7 @@ Ce wiki explique **comment utiliser l'application**. Pour les questions rapides,
 
 **Autres**
 - [[Langues disponibles]]
-- [[Confidentialite et suppression de compte]]
+- [[Confidentialité et suppression de compte]]
 
 ---
 
