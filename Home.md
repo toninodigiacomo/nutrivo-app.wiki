@@ -1,7 +1,6 @@
-# Nutrivo — Guide d'utilisation
+# Nutrivo - Guide d'utilisation
 
-Bienvenue sur le wiki de **[Nutrivo](https://nutrivo.vektoriel.com)**, une application de suivi nutritionnel et sportif : calcule tes besoins caloriques, suis tes repas et ton poids, et progresse vers ton objectif.
-
+Bienvenue sur le wiki de **[Nutrivo](https://nutrivo.vektoriel.com)**, une application de suivi nutritionnel et sportif : calcule tes besoins caloriques, suis tes repas et ton poids, et progresse vers ton objectif.  
 Ce wiki explique **comment utiliser l'application**. Pour les questions rapides, la [FAQ intégrée à l'application](https://nutrivo.vektoriel.com/app/visiteur/faq.html) est plus directe — ce wiki, lui, détaille chaque fonctionnalité.
 
 ## Par où commencer ?
