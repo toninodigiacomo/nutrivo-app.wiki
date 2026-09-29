@@ -23,7 +23,8 @@ Le plancher calorique de sécurité ne descend jamais sous ton métabolisme de b
 Chaque fois que tu recalcules tes objectifs, l'ancien calcul reste visible dans l'historique en bas de page - utile pour voir comment tes besoins ont évolué avec ton poids ou ton niveau d'activité.
 
 ## Demander le passage à Premium
-Un bouton dédié permet de faire une demande de passage à Premium, à valider par un administrateur. Voir [[Devenir Premium]].
+Un bouton dédié permet de faire une demande de passage à Premium, à valider par un administrateur.  
+Voir [[Devenir Premium]].
 
 ## Clé API pour l'estimation par photo (Premium)
 Si tu es Premium, une section spécifique de cette page permet d'enregistrer ta propre clé API Gemini - voir [[Estimation des calories par photo]] pour la marche à suivre complète.
