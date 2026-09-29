@@ -1,10 +1,9 @@
 # Nutrivo - Guide d'utilisation
 
 Bienvenue sur le wiki de **[Nutrivo](https://nutrivo.vektoriel.com)**, une application de suivi nutritionnel et sportif : calcule tes besoins caloriques, suis tes repas et ton poids, et progresse vers ton objectif.  
-Ce wiki explique **comment utiliser l'application**. Pour les questions rapides, la [FAQ intégrée à l'application](https://nutrivo.vektoriel.com/app/visiteur/faq.html) est plus directe — ce wiki, lui, détaille chaque fonctionnalité.
+Ce wiki explique **comment utiliser l'application**. Pour les questions rapides, la [FAQ intégrée à l'application](https://nutrivo.vektoriel.com/app/visiteur/faq.html) est plus directe - ce wiki, lui, détaille chaque fonctionnalité.
 
 ## Par où commencer ?
-
 - Tu n'as pas encore de compte : [[Premiers pas]]
 - Tu veux juste calculer un repas, sans t'inscrire : [[Calculer un repas sans compte]]
 - Tu as un compte et tu veux enregistrer tes repas au quotidien : [[Le journal de repas]]
@@ -12,7 +11,6 @@ Ce wiki explique **comment utiliser l'application**. Pour les questions rapides,
 - Tu veux comprendre d'où viennent tes objectifs caloriques : [[Mon profil et mes objectifs]]
 
 ## Sommaire
-
 **Prise en main**
 - [[Premiers pas]]
 - [[Rechercher un aliment]]
@@ -37,4 +35,5 @@ Ce wiki explique **comment utiliser l'application**. Pour les questions rapides,
 
 ---
 
-Une question qui ne trouve pas de réponse ici ? Regarde la [FAQ de l'application](https://nutrivo.vektoriel.com/app/visiteur/faq.html), ou ouvre une discussion sur ce dépôt.
+Une question qui ne trouve pas de réponse ici ?  
+Regarde la [FAQ de l'application](https://nutrivo.vektoriel.com/app/visiteur/faq.html), ou ouvre une discussion sur ce dépôt.
